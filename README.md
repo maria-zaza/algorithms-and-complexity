@@ -37,17 +37,10 @@ This repository contains theoretical and programming assignments covering algori
 
 ### [Assignment 1 — C++](programming-assignments/assignment-1/)
 
-#### [Electric Scooter](programming-assignments/assignment-1/electric-scooter/)
-
-Efficient computation of the maximum achievable score for multiple route queries subject to minimum and maximum route length constraints.
-
-**Topics:** Range Queries, Array Processing, Optimization.
-
-#### [Christmas Bonus](programming-assignments/assignment-1/christmas-bonus/)
-
-Maximizing the length of the Longest Increasing Subsequence (LIS) by applying a bounded additive modification to a contiguous interval of the original sequence.
-
-**Topics:** Longest Increasing Subsequence, Sequence Optimization.
+| Problem | Approach | Time | Space |
+| --- | --- | --- | --- |
+| [Electric Scooter](programming-assignments/assignment-1/README.md#electric-scooter) | Prefix sums and a sparse table for range minima | `O(N log N)` preprocessing, `O(1)` per query | `O(N log N)` |
+| [Christmas Bonus](programming-assignments/assignment-1/README.md#christmas-bonus) | Two passes of the longest increasing subsequence algorithm with binary search | `O(N log N)` | `O(N)` |
 
 ## Languages and Tools
 
