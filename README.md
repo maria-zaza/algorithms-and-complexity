@@ -1,20 +1,17 @@
 
 # Algorithms and Complexity
 
-Coursework for the MSc in Algorithms, Logic and Discrete
-Mathematics (ALMA).
+Coursework for the MSc in Algorithms, Logic and Discrete Mathematics (ALMA).
 
 **Academic Year:** 2026–2027
 
 ## Overview
 
-This repository contains solutions to algorithmic problems,
-including algorithm design, pseudocode, mathematical proofs
-of correctness, and time complexity analysis.
+This repository contains theoretical and programming assignments covering algorithm design, mathematical proofs of correctness, data structures, computational complexity analysis, and efficient algorithm implementations in C++.
 
-## Assignments
+## Theoretical Assignments
 
-### [Assignment 1](Assignment-1.pdf)
+### [Assignment 1](theoretical-assignments/Assignment-1.pdf)
 
 - Asymptotic Complexity
 - Reductions Between Problems
@@ -26,7 +23,7 @@ of correctness, and time complexity analysis.
 - Sparse Tables
 - Greedy Algorithms
 
-### [Assignment 2](Assignment-2.pdf)
+### [Assignment 2](theoretical-assignments/Assignment-2.pdf)
 
 - Greedy Algorithms
 - Scheduling Problems
@@ -36,15 +33,42 @@ of correctness, and time complexity analysis.
 - Knapsack Problem
 - Maximum Flow and Matchings
 
-## Tools
+## Programming Assignments
 
+### [Assignment 1 — C++](programming-assignments/assignment-1/)
+
+#### [Electric Scooter](programming-assignments/assignment-1/electric-scooter/)
+
+Efficient computation of the maximum achievable score for multiple route queries subject to minimum and maximum route length constraints.
+
+**Topics:** Range Queries, Array Processing, Optimization.
+
+#### [Christmas Bonus](programming-assignments/assignment-1/christmas-bonus/)
+
+Maximizing the length of the Longest Increasing Subsequence (LIS) by applying a bounded additive modification to a contiguous interval of the original sequence.
+
+**Topics:** Longest Increasing Subsequence, Sequence Optimization.
+
+## Languages and Tools
+
+- C++
 - LaTeX
-- Mathematical Analysis
-- Algorithmic Pseudocode
+- Git and GitHub
+
+## Core Skills
+
+- Algorithm Design and Implementation
+- Data Structures
+- Computational Complexity Analysis
+- Mathematical Proofs of Correctness
+- Combinatorial Optimization
+- Problem Solving
 
 ## Academic Programme
 
-MSc in Algorithms, Logic and Discrete Mathematics (ALMA)
+[MSc in Algorithms, Logic and Discrete Mathematics (ALMA)](https://alma.di.uoa.gr/)
 
-- National and Kapodistrian University of Athens
-- National Technical University of Athens
+Joint postgraduate programme offered by:
+
+- National and Kapodistrian University of Athens (NKUA)
+- National Technical University of Athens (NTUA)
