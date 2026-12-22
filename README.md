@@ -11,7 +11,7 @@ This repository contains theoretical and programming assignments covering algori
 
 ## Theoretical Assignments
 
-### [Assignment 1](theoretical-assignments/Assignment-1.pdf)
+### [Assignment 1](theoretical-assignments/Algorithms-1.pdf)
 
 - Asymptotic Complexity
 - Reductions Between Problems
@@ -23,7 +23,7 @@ This repository contains theoretical and programming assignments covering algori
 - Sparse Tables
 - Greedy Algorithms
 
-### [Assignment 2](theoretical-assignments/Assignment-2.pdf)
+### [Assignment 2](theoretical-assignments/Algorithms-2.pdf)
 
 - Greedy Algorithms
 - Scheduling Problems
